@@ -1,0 +1,4 @@
+transaction_pattern,record_count,percentage
+Low Transactions,206,66.88
+Typical Transactions,83,26.95
+High Transactions,19,6.17

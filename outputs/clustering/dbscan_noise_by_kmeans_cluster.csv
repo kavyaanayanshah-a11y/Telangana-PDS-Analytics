@@ -1,0 +1,5 @@
+cluster,total_records,dbscan_noise_records,noise_percentage
+0,25699,6,0.02
+1,3810,14,0.37
+2,20992,31,0.15
+3,1215,257,21.15

@@ -1,0 +1,5 @@
+cluster,total_records,avg_transactions,median_transactions,avg_total_rice,avg_wheat,avg_other_shop_transactions,avg_transaction_volatility
+0,25699,545.58,497.0,11280.0,0.14,193.7,0.06
+1,3810,964.22,915.0,21531.59,2773.98,743.31,0.11
+2,20992,260.51,263.0,5393.88,1.14,29.32,0.05
+3,1215,222.57,200.0,4656.34,98.29,130.39,0.51
